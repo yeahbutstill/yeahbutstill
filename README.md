@@ -2,7 +2,7 @@
 [<img src='https://asset-2.tstatic.net/tribunnewswiki/foto/bank/images/Mozart.jpg' alt='gang'>](https://github.com/yeahbutstill)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C459%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C466%20hrs%2025%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -20,10 +20,10 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     25 hrs 44 mins      ███████████████████████░░   92.03 % 
-Nix                      1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
-TOML                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
-QML                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+Rust                     28 hrs 22 mins      ███████████████████████░░   90.99 % 
+Nix                      2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+TOML                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+QML                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 netrw                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 ```
 
@@ -38,5 +38,5 @@ No AI Coding Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/yeahbutstill/yeahbutstill/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 23:26:33 UTC
+ Last Updated on 24/12/2026 23:12:35 UTC
 <!--END_SECTION:waka-->
