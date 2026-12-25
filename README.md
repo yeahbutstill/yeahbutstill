@@ -2,7 +2,9 @@
 [<img src='https://asset-2.tstatic.net/tribunnewswiki/foto/bank/images/Mozart.jpg' alt='gang'>](https://github.com/yeahbutstill)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C466%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C468%20hrs%2014%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-6%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -20,17 +22,33 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     28 hrs 22 mins      ███████████████████████░░   90.99 % 
-Nix                      2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
-TOML                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-QML                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
-netrw                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Rust                     22 hrs 17 mins      ██████████████████████░░░   87.41 % 
+Nix                      2 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+TOML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+QML                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+netrw                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 6 mins (0.41%)
+
+✍️ 0 lines written by AI, 1,914 lines written by hand (0.0% AI-written)
+
+🔤 496 Input Tokens, 258 Output Tokens
+
+💵 $0.01 Estimated AI Cost This Week
+
+🧠 3 AI Sessions, 0 AI Prompts
+
+Neovim                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 0 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -38,5 +56,5 @@ No AI Coding Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/yeahbutstill/yeahbutstill/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 23:12:35 UTC
+ Last Updated on 25/12/2026 23:10:10 UTC
 <!--END_SECTION:waka-->
