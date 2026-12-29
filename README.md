@@ -2,9 +2,9 @@
 [<img src='https://asset-2.tstatic.net/tribunnewswiki/foto/bank/images/Mozart.jpg' alt='gang'>](https://github.com/yeahbutstill)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C485%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C491%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-24%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -22,19 +22,19 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     30 hrs 15 mins      █████████████████████░░░░   82.46 % 
-Nix                      6 hrs               ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
-TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-QML                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Rust                     30 hrs 16 mins      █████████████████████░░░░   84.30 % 
+Nix                      5 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (0.78%)
+⏱ AI Coding Time: 24 mins (1.12%)
 
-✍️ 0 lines written by AI, 2,327 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 2,049 lines written by hand (0.0% AI-written)
 
 🔤 496 Input Tokens, 258 Output Tokens
 
@@ -56,5 +56,5 @@ Neovim                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yeahbutstill/yeahbutstill/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 02:04:34 UTC
+ Last Updated on 29/12/2026 23:55:09 UTC
 <!--END_SECTION:waka-->
