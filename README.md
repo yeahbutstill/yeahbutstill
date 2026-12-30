@@ -2,17 +2,17 @@
 [<img src='https://asset-2.tstatic.net/tribunnewswiki/foto/bank/images/Mozart.jpg' alt='gang'>](https://github.com/yeahbutstill)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C491%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C496%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-24%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-35%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                633 commits         ██████░░░░░░░░░░░░░░░░░░░   25.48 % 
-🌆 Daytime                827 commits         ████████░░░░░░░░░░░░░░░░░   33.29 % 
-🌃 Evening                595 commits         ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
-🌙 Night                  429 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
+🌞 Morning                633 commits         ██████░░░░░░░░░░░░░░░░░░░   25.47 % 
+🌆 Daytime                828 commits         ████████░░░░░░░░░░░░░░░░░   33.32 % 
+🌃 Evening                595 commits         ██████░░░░░░░░░░░░░░░░░░░   23.94 % 
+🌙 Night                  429 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.26 % 
 ```
 
 
@@ -22,19 +22,19 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     30 hrs 16 mins      █████████████████████░░░░   84.30 % 
-Nix                      5 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
-TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Rust                     31 hrs 53 mins      ██████████████████████░░░   87.14 % 
+Nix                      4 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 mins (1.12%)
+⏱ AI Coding Time: 35 mins (1.61%)
 
-✍️ 0 lines written by AI, 2,049 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,685 lines written by hand (0.0% AI-written)
 
 🔤 496 Input Tokens, 258 Output Tokens
 
@@ -56,5 +56,5 @@ Neovim                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yeahbutstill/yeahbutstill/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 23:55:09 UTC
+ Last Updated on 30/12/2026 23:56:11 UTC
 <!--END_SECTION:waka-->
