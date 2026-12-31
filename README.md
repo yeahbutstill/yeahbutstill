@@ -2,9 +2,9 @@
 [<img src='https://asset-2.tstatic.net/tribunnewswiki/foto/bank/images/Mozart.jpg' alt='gang'>](https://github.com/yeahbutstill)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C496%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C498%20hrs%2016%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-35%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-38%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -22,19 +22,19 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     31 hrs 53 mins      ██████████████████████░░░   87.14 % 
-Nix                      4 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
-directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
-TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Rust                     27 hrs 26 mins      ██████████████████████░░░   86.13 % 
+Nix                      4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
+directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 mins (1.61%)
+⏱ AI Coding Time: 38 mins (2.02%)
 
-✍️ 0 lines written by AI, 1,685 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,424 lines written by hand (0.0% AI-written)
 
 🔤 496 Input Tokens, 258 Output Tokens
 
@@ -56,5 +56,5 @@ Neovim                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yeahbutstill/yeahbutstill/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 23:56:11 UTC
+ Last Updated on 31/12/2026 23:52:13 UTC
 <!--END_SECTION:waka-->
