@@ -2,9 +2,9 @@
 [<img src='https://asset-2.tstatic.net/tribunnewswiki/foto/bank/images/Mozart.jpg' alt='gang'>](https://github.com/yeahbutstill)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C498%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C501%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-38%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-41%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -22,27 +22,24 @@
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     27 hrs 26 mins      ██████████████████████░░░   86.13 % 
-Nix                      4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
-TOML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Rust                     28 hrs 29 mins      ██████████████████████░░░   86.48 % 
+Nix                      4 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
+directory                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+TOML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 38 mins (2.02%)
+⏱ AI Coding Time: 35 mins (1.8%)
 
-✍️ 0 lines written by AI, 1,424 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,613 lines written by hand (0.0% AI-written)
 
-🔤 496 Input Tokens, 258 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $0.01 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 0 AI Prompts
-
-Neovim                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🧠 1 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -56,5 +53,5 @@ Neovim                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yeahbutstill/yeahbutstill/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:52:13 UTC
+ Last Updated on 02/01/2027 00:00:38 UTC
 <!--END_SECTION:waka-->
